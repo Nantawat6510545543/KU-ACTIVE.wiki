@@ -17,6 +17,8 @@ This is a wiki containing documentation for KU ACTIVE
 * [[Iteration 2 Plan]]
 * [[Iteration 3 Plan]]
 * [[Iteration 4 Plan]]
+* [[Iteration 5 Plan]]
+* [[Iteration 6 Plan]]
 
 ## Project Board
 
@@ -24,4 +26,6 @@ This is a wiki containing documentation for KU ACTIVE
 * [Iteration 2](https://github.com/users/Nantawat6510545543/projects/4/views/3)
 * [Iteration 3](https://github.com/users/Nantawat6510545543/projects/4/views/4)
 * [Iteration 4](https://github.com/users/Nantawat6510545543/projects/4/views/5)
+* [Iteration 5](https://github.com/users/Nantawat6510545543/projects/4/views/5)
+* [Iteration 6](https://github.com/users/Nantawat6510545543/projects/4/views/6)
 * [Backlog](https://github.com/users/Nantawat6510545543/projects/4/views/1)
