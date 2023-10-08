@@ -1,7 +1,5 @@
 # Process
-The application will be implemented in 6 iterations. Each iteration has a duration of one week.
-
-At the start of each iteration, the project planed and project requirements are reviewed and updated as necessary, and an iteration plan is created. A task board and issues are used to record and track work and defects.
+Our team will use an iterative and incremental process with iteration length of 1 week, starting on Wednesday and ending Tuesday. Team will meet every Saturday and Tuesday. Retrospective will be held on Tuesday. A summary of retrospectives with a plan for process improvement will be recorded in the project wiki.
 
 # Timeline
 
