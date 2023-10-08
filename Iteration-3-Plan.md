@@ -1,5 +1,5 @@
 # Goal
-
+The goal for this iteration is to implementing web-pages and Django views by adding index, user profile, friends list, login, signup, and logout pages and navigation bar.
 # Features
 1) Start Implementing pages using wysiwyg including index, user profile, friends list, login, signup, and logout pages and navigation bar.
 2) Implement Django views and URLs in accordance with wysiwyg.
