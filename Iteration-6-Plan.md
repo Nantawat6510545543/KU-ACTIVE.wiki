@@ -1,5 +1,5 @@
 # Goal
-
+This iteration's goal is to Review all of the features and make the app ready for deployment.
 # Features
 1) Review and test application. 
 2) Deploy the web application.
