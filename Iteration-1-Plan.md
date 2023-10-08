@@ -2,11 +2,11 @@
 
 ## Features
 1) Project planning.
-2) Create UML models.
+2) UML models.
 3) Initialize the repository on Github, complete the wiki page, and development plan.
-4) Implement the Django model.
+4) Django model.
 5) Externalize configuration.
-6) Write tests for models.
+6) tests for models.
 
 ## Milestone
 1) Completed domain model for Models.
