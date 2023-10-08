@@ -2,7 +2,7 @@
 Our team will use an iterative and incremental process with iteration length of 1 week, starting on Wednesday and ending Tuesday. Team will meet every Saturday and Tuesday. Retrospective will be held on Tuesday. A summary of retrospectives with a plan for process improvement will be recorded in the project wiki.
 
 # Timeline
-TODO: please add for me
+TODO: please add for me pei arm
 |Iteration | Features
 |-- | --
 | 1 | 
@@ -80,7 +80,7 @@ TODO: please add for me
 * `HTML` for define the content of web pages.
 * `CSS` for specify the layout of web pages.
 * `JavaScript` for program the behavior of web pages.
-
+* `PostgreSQL` for creating a database system.
 
 
 
