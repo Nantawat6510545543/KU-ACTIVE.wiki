@@ -1,4 +1,4 @@
-# Welcome to the KU ACTIVE wiki
+# Welcome to the KU-ACTIVE wiki
 This is a wiki containing documentation for KU ACTIVE 
 
 ## Documents
