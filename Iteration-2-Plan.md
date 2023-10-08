@@ -1,5 +1,5 @@
 # Goal
-This iteration aims to enhance the user protection of the app by implementing various features related to user authentication and secure data storage.
+This iteration aims to enhance the user protection of the app by implementing various features related to user authentication and secure data storage and tests for user authentication.
 
 # Features
 1) OAuth-based authentication methods
