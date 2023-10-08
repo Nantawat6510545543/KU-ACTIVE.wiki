@@ -6,7 +6,7 @@ At present, when an activity is held In most cases, we will receive a notificati
 3) Activity tracking is a bit sketchy and difficult. In order to record activities, it may be easy for people who have little activity, but for people who like activities, it will be very messy.
 
 ## Vision
-
+This application is made for anyone who wants to have tools to see the activities to participate in and can manage their activities easily.
 ## Additional Detail
 
 ## Alternative Products and Solutions
