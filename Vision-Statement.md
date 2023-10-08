@@ -12,7 +12,7 @@ This application is made for anyone who wants to have tools to see the activitie
 ## Alternative Products and Solutions
 There are other free web-based applications for Participation activity. one such products are:
 
-# TODO: add for me please
+ TODO: add for me please
 ## Main Features
 1) Accessibility: All users can easily access activities on the index page.
 2) Activity Details: Users can view detailed information about any activity.
