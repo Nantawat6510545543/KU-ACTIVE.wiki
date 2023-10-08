@@ -1,5 +1,5 @@
 # Goal
-
+The goal for this iteration is to enhance the user experience and functionality of the app.
 # Features
 1) Improve the overall appearance of the web application.
 2) Conduct refactoring for code optimization and maintainability.
