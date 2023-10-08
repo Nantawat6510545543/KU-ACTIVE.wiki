@@ -6,13 +6,11 @@ At present, when an activity is held In most cases, we will receive a notificati
 ## Vision
 This application is made for anyone who wants to have tools to see the activities to participate in and can manage their activities easily.
 ## Additional Detail
-1) Announcement via LINE, which is an app that we usually use to chat with each other. When we see someone announce an event, sometimes we may save it to read later. This may cause the activity to be forgotten.
-2) Receiving announcements from those apps It's not quite as flexible as we want to add different activities. quite difficult As for announcements through Nisit Ku, there are usually only official activities.
-3) Activity tracking is a bit sketchy and difficult. In order to record activities, it may be easy for people who have little activity, but for people who like activities, it will be very messy.
+TODO: add for me please
 ## Alternative Products and Solutions
 There are other free web-based applications for Participation activity. one such products are:
 
- TODO: add for me please
+TODO: add for me please
 ## Main Features
 1) Accessibility: All users can easily access activities on the index page.
 2) Activity Details: Users can view detailed information about any activity.
