@@ -6,11 +6,11 @@ At present, when an activity is held In most cases, we will receive a notificati
 ## Vision
 This application is made for anyone who wants to have tools to see the activities to participate in and can manage their activities easily.
 ## Additional Detail
-TODO: add for me please
+TODO: add for me please pe arm
 ## Alternative Products and Solutions
 There are other free web-based applications for Participation activity. one such products are:
 
-TODO: add for me please
+TODO: add for me please pe arm
 ## Main Features
 1) Accessibility: All users can easily access activities on the index page.
 2) Activity Details: Users can view detailed information about any activity.
