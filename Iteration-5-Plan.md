@@ -1,5 +1,5 @@
 # Goal
-This iteration's goal is to gather feedback and make Iiprovements from user, Deal with any problems or suggestions and Making installation instructions.
+This iteration's goal is to gather feedback and make improvements from user, Deal with any problems or suggestions and Making installation instructions.
 # Features
 1) Conduct User Acceptance Testing (UAT) with real users to gather feedback and make improvements.
 2) Deal with any problems or suggestions from the UAT procedure.
