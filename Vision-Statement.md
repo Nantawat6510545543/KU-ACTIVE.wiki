@@ -1,9 +1,9 @@
-# Background
+## Background
 
-# Vision
+## Vision
 
-# Additional Detail
+## Additional Detail
 
-# Alternative Products and Solutions
+## Alternative Products and Solutions
 
-# Main Features
+## Main Features
