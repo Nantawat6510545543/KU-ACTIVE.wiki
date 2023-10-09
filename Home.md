@@ -1,5 +1,5 @@
 # Welcome to the KU-ACTIVE wiki
-This is a wiki containing documentation for KU-ACTIVE 
+This is a wiki containing documentation for KU-ACTIVE web application project.
 
 ## Documents
 
