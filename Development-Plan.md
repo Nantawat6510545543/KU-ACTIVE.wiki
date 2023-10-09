@@ -2,53 +2,30 @@
 Our team will use an iterative and incremental process with iteration length of 1 week, starting on Wednesday and ending Tuesday. Team will meet every Saturday and Tuesday. Retrospective will be held on Tuesday. A summary of retrospectives with a plan for process improvement will be recorded in the project wiki.
 
 # Timeline
-TODO: please add for me pe arm
+
 |Iteration | Features
 |-- | --
-| 1 | 
-|   | 
-|   | 
-|   | 
-|   | 
-|   | 
-|   | 
-| 2 | 
-|   | 
-|   | 
-|   | 
-|   | 
-|   | 
-|   | 
-|   | 
-|   | 
-| 3 | 
-|   | 
-|   | 
-|   | 
-|   | 
-|   | 
-|   | 
-| 4 | 
-|   | 
-|   | 
-|   | 
-|   | 
-|   | 
-|   | 
-| 5 | 
-|   | 
-|   | 
-|   | 
-|   | 
-|   | 
-|   | 
-| 6 | 
-|   | 
-|   | 
-|   | 
-|   | 
-|   | 
-|   | 
+| 1 | Project planning.
+|   | Create UML models.
+|   | Initialize the repository on Github, complete the wiki page, and development plan.
+|   | Implement the Django model.
+|   | Externalize configuration.
+|   | Write tests for models.
+| 2 | Implement OAuth-based authentication methods.
+|   | Write tests for user authentication.
+|   | Set up secure storage for user's work.
+| 3 | Start Implementing pages using wysiwyg including index, user profile, friends list, login, signup, and logout pages and navigation bar.
+|   | Implement Django views and URLs in accordance with wysiwyg.
+|   | Ensure smooth navigation between pages.
+|   | Write tests for views.
+| 4 | Improve the overall appearance of the web application.
+|   | Conduct refactoring for code optimization and maintainability.
+| 5 | Conduct User Acceptance Testing (UAT) with real users to gather feedback and make improvements.
+|   | Deal with any problems or suggestions from the UAT procedure.
+|   | Write the project's documentation, including user manuals.
+| 6 | Review and test application. 
+|   | Deploy the web application.
+
 # Milestones
 | Iteration | Milestone
 |--|--|
