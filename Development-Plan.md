@@ -20,6 +20,7 @@ Our team will use an iterative and incremental process with iteration length of 
 |   | Write tests for views.
 | 4 | Improve the overall appearance of the web application.
 |   | Conduct refactoring for code optimization and maintainability.
+|   | Set up secure storage for the user's work.
 | 5 | Conduct User Acceptance Testing (UAT) with real users to gather feedback and make improvements.
 |   | Deal with any problems or suggestions from the UAT procedure.
 |   | Write the project's documentation, including user manuals.
@@ -30,7 +31,8 @@ Our team will use an iterative and incremental process with iteration length of 
 | Iteration | Milestone
 |--|--|
 | 1 | Completed domain model for Models.
-|   | GitHub repository initialized Basic Django models implemented.
+|   | GitHub repository initialized 
+|   | Basic Django models implemented.
 |   | Configuration externalized.
 |   | Tests for models are in place.
 | 2 | User authentication implemented.
@@ -42,10 +44,11 @@ Our team will use an iterative and incremental process with iteration length of 
 |   | Ensure that all pages have a user-friendly and visually appealing design.
 | 4 | Achieve a significantly enhanced overall appearance.
 |   | Conduct thorough code refactoring for improved maintainability.
+|   | Implement secure storage for user-generated content.
 | 5 | User Acceptance Testing has been completed successfully with the gathering of useful comments.
 |   | All problems and suggestions from the UAT were handled and fixed.
 |   | User manuals documentation are available.
-
+| 6 | Successful deployment of the web application.
 
 # Technology and Tools
 * `Python` programming language to implement the application.
