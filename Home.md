@@ -26,6 +26,6 @@ This is a wiki containing documentation for KU-ACTIVE web application project.
 * [Iteration 2](https://github.com/users/Nantawat6510545543/projects/4/views/3)
 * [Iteration 3](https://github.com/users/Nantawat6510545543/projects/4/views/4)
 * [Iteration 4](https://github.com/users/Nantawat6510545543/projects/4/views/5)
-* [Iteration 5](https://github.com/users/Nantawat6510545543/projects/4/views/5)
-* [Iteration 6](https://github.com/users/Nantawat6510545543/projects/4/views/6)
+* [Iteration 5](https://github.com/users/Nantawat6510545543/projects/4/views/6)
+* [Iteration 6](https://github.com/users/Nantawat6510545543/projects/4/views/7)
 * [Backlog](https://github.com/users/Nantawat6510545543/projects/4/views/1)
