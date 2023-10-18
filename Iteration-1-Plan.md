@@ -24,7 +24,7 @@ This iteration aims to Initialize everything start with planning the Project, cr
 - Limited time resulted in incomplete test coverage.
 - Identified a bug during the project but couldn't resolve it.
 
-## What Can Be Done to Improve?
+### What Can Be Done to Improve?
 1. **Code Formatting**: Prioritize code formatting and adhere to coding standards to enhance code quality and maintainability.
 2. **Test Coverage**: Allocate more time for comprehensive testing to ensure better coverage and fewer bugs in the future.
 3. **Bug Resolution**: Address identified bugs promptly and consider implementing a process for resolving such issues efficiently.
