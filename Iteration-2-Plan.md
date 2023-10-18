@@ -13,3 +13,13 @@ This iteration aims to enhance the user protection of the app by implementing va
 
 # Tasks
 All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/Nantawat6510545543/projects/4/views/3).
+
+## Retrospective
+### What went right?
+- 
+- 
+### What went wrong?
+- 
+-
+### What to do to improve?
+-
