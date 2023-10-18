@@ -15,13 +15,6 @@ This iteration aims to Initialize everything start with planning the Project, cr
 4) Configuration externalized.
 5) Tests for models are in place.
 
-## Acceptance Criteria
-1) 
-2) 
-3) 
-4) 
-5) 
-
 ## Retrospective
 ### What went right?
 - 
