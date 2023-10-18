@@ -16,11 +16,11 @@ This iteration aims to Initialize everything start with planning the Project, cr
 5) Tests for models are in place.
 
 ## Acceptance Criteria
-1) Completed domain model for Models.
-2) GitHub repository initialized.
-3) Basic Django models implemented.
-4) Configuration externalized.
-5) Tests for models are in place.
+1) 
+2) 
+3) 
+4) 
+5) 
 
 ## Retrospective
 ### What went right?
