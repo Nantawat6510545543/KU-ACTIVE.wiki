@@ -15,5 +15,23 @@ This iteration aims to Initialize everything start with planning the Project, cr
 4) Configuration externalized.
 5) Tests for models are in place.
 
+## Acceptance Criteria
+1) Completed domain model for Models.
+2) GitHub repository initialized.
+3) Basic Django models implemented.
+4) Configuration externalized.
+5) Tests for models are in place.
+
+## Retrospective
+# What went right?
+- 
+- 
+# What went wrong?
+- 
+-
+# What to do to improve?
+-
+-
+
 ## Tasks
 All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/Nantawat6510545543/projects/4/views/2).
