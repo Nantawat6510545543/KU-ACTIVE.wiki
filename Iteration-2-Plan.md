@@ -4,12 +4,12 @@ This iteration aims to enhance the user protection of the app by implementing va
 # Features
 1) OAuth-based authentication methods
 2) tests for user authentication.
-3) Set up secure storage for user's work
+3) Implement user profiles and friendship model.
 
 # Milestone
 1) User authentication implemented.
 2) User authentication tests completed.
-3) Implement secure storage for user-generated content.
+3) User profiles and friendship model implemented.
 
 # Tasks
 All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/Nantawat6510545543/projects/4/views/3).
