@@ -23,13 +23,13 @@ This iteration aims to Initialize everything start with planning the Project, cr
 5) Tests for models are in place.
 
 ## Retrospective
-# What went right?
+### What went right?
 - 
 - 
-# What went wrong?
+### What went wrong?
 - 
 -
-# What to do to improve?
+### What to do to improve?
 -
 -
 
