@@ -14,7 +14,8 @@ This iteration aims to enhance the user protection of the app by implementing va
 # Retrospective
 ## What went right?
 - Our feature set is functional but not yet comprehensive.
-- We implemented an automatic project setup, allowing anyone to easily clone and work on the project.
+- We implemented an automatic project setup, allowing anyone to easily clone and work on the project.'
+- The decision to split this iteration into two sub-branches has facilitated smoother development.
 ## What went wrong?
 - Lingering old bugs remain unresolved, while new bugs have surfaced.
 - Certain tasks have had to be deferred to the next iteration due to time constraints.
