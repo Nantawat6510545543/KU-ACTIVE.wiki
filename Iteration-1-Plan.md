@@ -18,6 +18,7 @@ This iteration aims to Initialize everything start with planning the Project, cr
 ## Retrospective
 ### Successes:
 - We successfully completed a significant portion of the tasks.
+- Development of an exemplary project page view.
 
 ### Areas for Improvement:
 - Code quality suffered due to formatting issues.
@@ -25,10 +26,10 @@ This iteration aims to Initialize everything start with planning the Project, cr
 - Identified a bug during the project but couldn't resolve it.
 
 ### What Can Be Done to Improve?
-1. **Code Formatting**: Prioritize code formatting and adhere to coding standards to enhance code quality and maintainability.
-2. **Test Coverage**: Allocate more time for comprehensive testing to ensure better coverage and fewer bugs in the future.
-3. **Bug Resolution**: Address identified bugs promptly and consider implementing a process for resolving such issues efficiently.
-4. **Time Management**: Establish better time management practices to allocate sufficient resources for each project phase and handle unexpected issues effectively.
+- **Code Formatting**: Prioritize code formatting and adhere to coding standards to enhance code quality and maintainability.
+- **Test Coverage**: Allocate more time for comprehensive testing to ensure better coverage and fewer bugs in the future.
+- **Bug Resolution**: Address identified bugs promptly and consider implementing a process for resolving such issues efficiently.
+- **Time Management**: Establish better time management practices to allocate sufficient resources for each project phase and handle unexpected issues effectively.
 
 ## Tasks
 All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/Nantawat6510545543/projects/4/views/2).
