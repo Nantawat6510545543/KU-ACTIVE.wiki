@@ -11,11 +11,10 @@ There are other free web-based applications for Participation activity. one such
 - Nisit KU - can show information about each activity on the calendar of the app. Most of them are formal activities.
 
 ## Main Features
-1) Accessibility: All users can easily access activities on the index page.
-2) Activity Details: Users can view detailed information about any activity.
-3) Search/Sort/Filter: Users have the ability to efficiently search, sort, and filter activities to cater to their preferences.
-4) User Participation: Authorized users can seamlessly join or leave activities, enhancing their experience.
-5) Activity Management: Authorized users can pin or favorite activities based on their preferences and create, edit, or remove activities as desired.
-6) Schedule Calendar: Users have access to a user-friendly calendar to keep track of their activities.
-7) Profile Exploration: Authorized users can explore the profiles of other authorized users, including their own. 
-8) Social Connectivity: Authorized users can send, accept, or remove friend requests from other authorized users and manage their friend lists with ease.  
+1. Navigation System: Users can view activities on the main page and navigate to other pages using the navigation bar.
+1. Search System: Users can search, sort and filter activities to suit their preferences.
+1. Activity Details: Users can view information about any activity, such as the start date, start time, or venue location.
+1. Participation System: Authenticated users can join or leave activities.
+1. Activity Management System: Authenticated users can pin or favorite activities based on their preferences and create, edit or remove activities as desired.
+1. Profile Management System: Authenticated users can view the profiles of other authenticated users, including their own.
+1. Friend Management System: Authenticated users can send, accept or remove friend requests from other authenticated users and manage their friend lists.
