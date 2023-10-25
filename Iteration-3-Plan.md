@@ -12,11 +12,14 @@ The goal for this iteration is to implementing web-pages and Django views by add
 
 # Retrospective
 ## What went right?
-- 
-- 
+- Better Code Organization: We've made good progress in tidying up our code, making it easier to work with.
+- Smooth Backend-Frontend Collaboration: Our teams are working well together, ensuring our project stays on track.
+- Impressive Frontend Work: The frontend team has been doing a fantastic job; the results are quite impressive.
 ## What went wrong?
-- 
--
+- Delayed Iteration: We faced some slowdowns due to a pesky bug. We tried to use complex design patterns, which made our code hard to understand and fix. Unfortunately, the fixes added more complications than necessary.
+- Diverse Tools and Environments: Our team members use different IDEs and operating systems, which led to issues when sharing code.  
+- Internal Communication Issues: While our backend-frontend cooperation is going well, we've run into problems with internal discussions.  
+- Legacy Work Hangover: We had to pick up work from the previous iteration that didn't meet our standards. This might throw off our project schedule.
 ## What to do to improve?
 -
 
