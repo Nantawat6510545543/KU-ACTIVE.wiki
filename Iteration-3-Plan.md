@@ -21,7 +21,9 @@ The goal for this iteration is to implementing web-pages and Django views by add
 - Internal Communication Issues: While our backend-frontend cooperation is going well, we've run into problems with internal discussions.  
 - Legacy Work Hangover: We had to pick up work from the previous iteration that didn't meet our standards. This might throw off our project schedule.
 ## What to do to improve?
--
+- Enhance Communication: Consider scheduling more team meetings to foster better communication.
+- Streamline Code Integration: Develop a separate branch for new features and only merge them into the testing branch once the work is complete. After thorough testing, integrate the changes into the main branch.
+- Prioritize Code Clarity: Focus on simplifying code readability rather than attempting complex techniques that team members may not be familiar with.
 
 # Tasks
 All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/Nantawat6510545543/projects/4/views/4).
