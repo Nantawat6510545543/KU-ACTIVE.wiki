@@ -13,11 +13,11 @@ Our team will use an iterative and incremental process with iteration length of 
 |   | Write tests for models.
 | 2 | Implement OAuth-based authentication methods.
 |   | Write tests for user authentication.
-|   | Set up secure storage for user's work.
-| 3 | Start Implementing pages using wysiwyg including index, user profile, friends list, login, signup, and logout pages and navigation bar.
-|   | Implement Django views and URLs in accordance with wysiwyg.
-|   | Ensure smooth navigation between pages.
-|   | Write tests for views.
+|   | Implement user profiles and friendship model.
+| 3 | Start Implementing pages using WYSIWYG including index, user profile, friends list, login, signup, and logout pages and navigation bar.
+|   | Implement Django views and URLs in accordance with WYSIWYG.
+|   | Write tests for views and continue writing tests for models.
+|   | Set up secure storage for the user's work using Neon and Firebase.
 | 4 | Improve the overall appearance of the web application.
 |   | Conduct refactoring for code optimization and maintainability.
 |   | Set up secure storage for the user's work.
@@ -37,11 +37,11 @@ Our team will use an iterative and incremental process with iteration length of 
 |   | Tests for models are in place.
 | 2 | User authentication implemented.
 |   | User authentication tests completed.
-|   | Implement secure storage for user-generated content.
+|   | User profiles and friendship model implemented.
 | 3 | Django views and URLs are implemented according to WYSIWYG.
 |   | Initial work on views and URLs according to WYSIWYG.
-|   | Tests for views are functioning.
-|   | Ensure that all pages have a user-friendly and visually appealing design.
+|   | Tests are functioning.
+|   | Implement secure storage for user-generated content using Neon and Firebase.
 | 4 | Achieve a significantly enhanced overall appearance.
 |   | Conduct thorough code refactoring for improved maintainability.
 |   | Implement secure storage for user-generated content.
