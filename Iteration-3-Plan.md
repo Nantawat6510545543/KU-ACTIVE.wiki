@@ -3,14 +3,12 @@ The goal for this iteration is to implementing web-pages and Django views by add
 # Features
 1) Start Implementing pages using wysiwyg including index, user profile, friends list, login, signup, and logout pages and navigation bar.
 2) Implement Django views, forms and URLs in accordance with wysiwyg.
-3) smooth navigation between pages.
-4) tests for views.
+4) tests for views and models.
 
 # Milestone
 1) Django views and URLs are implemented according to wysiwyg.
 2) Initial work on views, forms and URLs according to wysiwyg.
-3) Tests for views are functioning.
-4) Ensure that all pages have a user-friendly and visually appealing design.
+3) Tests are functioning.
 
 # Retrospective
 ## What went right?
