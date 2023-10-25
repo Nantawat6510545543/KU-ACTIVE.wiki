@@ -3,12 +3,14 @@ The goal for this iteration is to implementing web-pages and Django views by add
 # Features
 1) Start Implementing pages using wysiwyg including index, user profile, friends list, login, signup, and logout pages and navigation bar.
 2) Implement Django views, forms and URLs in accordance with wysiwyg.
-4) tests for views and models.
+3) Tests for views and models.
+4) Set up secure storage for the user's work using Neon and Firebase.
 
 # Milestone
 1) Django views and URLs are implemented according to wysiwyg.
 2) Initial work on views, forms and URLs according to wysiwyg.
 3) Tests are functioning.
+4) Implement secure storage for user-generated content using Neon and Firebase.
 
 # Retrospective
 ## What went right?
