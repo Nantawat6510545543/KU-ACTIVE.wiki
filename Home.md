@@ -5,6 +5,8 @@ This is a wiki containing documentation for KU-ACTIVE web application project.
 
 * [[Vision Statement]]
 
+* [Project proposal](https://docs.google.com/document/d/1fCbarHMIbQTxGYIbg5Lh2DMRRupwHXWj80ErWb67ScI/edit?usp=sharing)
+
 * [[User Stories]]
 
 * [[Requirements]]
