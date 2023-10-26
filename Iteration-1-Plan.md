@@ -16,16 +16,16 @@ This iteration aims to Initialize everything start with planning the Project, cr
 5) Tests for models are in place.
 
 # Retrospective
-## Successes:
+## What went right?
 - We successfully completed a significant portion of the tasks.
 - Development of an exemplary project page view.
 
-## Areas for Improvement:
+## What went wrong?
 - Code quality suffered due to formatting issues.
 - Limited time resulted in incomplete test coverage.
 - Identified a bug during the project but couldn't resolve it.
 
-## What Can Be Done to Improve?
+## What to do to improve?
 - **Code Formatting**: Prioritize code formatting and adhere to coding standards to enhance code quality and maintainability.
 - **Test Coverage**: Allocate more time for comprehensive testing to ensure better coverage and fewer bugs in the future.
 - **Bug Resolution**: Address identified bugs promptly and consider implementing a process for resolving such issues efficiently.
