@@ -8,7 +8,7 @@ I want to pin on the interest activities, So that I can check for them later.
 
 ### Friend management
 As a Kasetsart student who wants to do activities with my friends,  
-I want to send or accept a friend request, So that I can see the activity that my friend joined and join with them.
+I want to send or accept friend requests, So that I can see the activity that my friend joined and join with them.
 
 ### Activity Create
 As an activity organizer,  
