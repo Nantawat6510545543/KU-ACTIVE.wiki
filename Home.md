@@ -15,6 +15,8 @@ This is a wiki containing documentation for KU-ACTIVE web application project.
 
 * [[Domain Model]]
 
+* [[PEP 8]]
+
 ## Iteration Plans
 
 * [[Iteration 1 Plan]]
