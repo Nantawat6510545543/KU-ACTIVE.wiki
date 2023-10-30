@@ -22,14 +22,13 @@ This iteration aims to Initialize everything start with planning the Project, cr
 
 ## What went wrong?
 - Code quality suffered due to formatting issues.
-- Limited time resulted in incomplete test coverage.
+- Limited time resulted in incomplete test.
 - Identified a bug during the project but couldn't resolve it.
 
 ## What to do to improve?
-- **Code Formatting**: Prioritize code formatting and adhere to coding standards to enhance code quality and maintainability.
-- **Test Coverage**: Allocate more time for comprehensive testing to ensure better coverage and fewer bugs in the future.
-- **Bug Resolution**: Address identified bugs promptly and consider implementing a process for resolving such issues efficiently.
-- **Time Management**: Establish better time management practices to allocate sufficient resources for each project phase and handle unexpected issues effectively.
+- We should write code that is easy to understand in order to facilitate further development.
+- We should develop better time management for features, so we have more time to tests.
+- We should finish fixing bugs before pushing the code to ensure that there are no remaining bugs in the project.
 
 # Tasks
 All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/Nantawat6510545543/projects/4/views/2).
