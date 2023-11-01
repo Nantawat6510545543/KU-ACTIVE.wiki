@@ -4,7 +4,7 @@ I want to see the available activity and the details, So that I can make a decis
 
 ### Activity Pin
 As a Kasetsart student who has an unstable schedule,  
-I want to pin on the interest activities, So that I can check for them later.
+I want to pin on the interest activities, So that I can check them later.
 
 ### Friend management
 As a Kasetsart student who wants to do activities with my friends,  
