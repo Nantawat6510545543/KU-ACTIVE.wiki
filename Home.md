@@ -17,6 +17,8 @@ This is a wiki containing documentation for KU-ACTIVE web application project.
 
 * [[Coding standard]]
 
+* [Presentation Slide](https://www.canva.com/design/DAFv6ylFL-4/kFbMOuDSBYJjyXn7nF_erA/edit?utm_content=DAFv6ylFL-4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
 ## Iteration Plans
 
 * [[Iteration 1 Plan]]
