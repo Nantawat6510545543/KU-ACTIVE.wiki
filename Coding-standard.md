@@ -26,6 +26,10 @@ We avoid nesting if-else statements by breaking complex logic into smaller funct
 | Variables/Functions| lowercase_with_underscores | `configure_database_settings`, `local_database` | 
 
 ## Docstring Style and Type Hints
+### Docstring Requirement
+Every public class and function is required to have a docstring that explains its functionality and usage. We use the Sphinx docstring format for consistency and readability.
+### Type Hints
+We use Python type hinting system for specifying parameter and return values 
 
 ## Style Checker Tools
 - flake8
