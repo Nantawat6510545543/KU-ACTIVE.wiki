@@ -13,5 +13,4 @@ We use `is not` operator rather than `not ... is`. While both expressions are fu
 
 ##Style Checker tool
 - flake8
-- coverage
-- 
+- coverage 
