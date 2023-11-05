@@ -12,9 +12,10 @@ There are other free web-based applications for Participation activity. one such
 
 ## Main Features
 1. Navigation System: Users can view activities on the main page and navigate to other pages using the navigation bar.
-1. Search System: Users can search, sort and filter activities to suit their preferences.
-1. Activity Details: Users can view information about any activity, such as the start date, start time, or venue location.
-1. Participation System: Authenticated users can join or leave activities.
-1. Activity Management System: Authenticated users can pin or favorite activities based on their preferences and create, edit or remove activities as desired.
-1. Profile Management System: Authenticated users can view the profiles of other authenticated users, including their own.
-1. Friend Management System: Authenticated users can send, accept or remove friend requests from other authenticated users and manage their friend lists.
+2. Search System: Users can search, sort and filter activities to suit their preferences.
+3. Activity Details: Users can view information about any activity, such as the start date, start time, or venue location.
+4. Participation System: Authenticated users can join or leave activities.
+5. Activity Management System: Authenticated users can pin or favorite activities based on their preferences and create, edit or remove activities as desired.
+6. Profile Management System: Authenticated users can view the profiles of other authenticated users, including their own.
+7. Friend Management System: Authenticated users can send, accept or remove friend requests from other authenticated users and manage their friend lists.
+8. Calendar: Authenticated users can view the calendar, add events and remove events from it.
