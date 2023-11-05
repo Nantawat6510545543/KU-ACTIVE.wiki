@@ -27,9 +27,9 @@ We avoid nesting if-else statements by breaking complex logic into smaller funct
 
 ## Docstring Style and Type Hints
 ### Docstring Requirement
-Every public class and function is required to have a docstring that explains its functionality and usage. We use the Sphinx docstring format for consistency and readability.
+Every public class and function are required to have a docstring that explains its functionality and usage. We use the Google docstring format for consistency and readability.
 ### Type Hints
-We use Python type hinting system for specifying parameter and return values 
+We use Python type hinting system for specifying parameter and return values. 
 
 ## Style Checker Tools
 - flake8
