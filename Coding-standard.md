@@ -1,10 +1,13 @@
 # Coding standard for our project
-We mostly follow the Python PEP8 convention, which is a well-known choice among our team.
+For the most part, we follow the Python PEP8 convention, which is what our team is familiar with.
 
-## Indentation 
+## Code Lay-out 
+### Indentation
 We use 4 spaces per indentation level for more readable, especially in HTML files.
 
-## Comparison
+
+## Programming Recommendations
+### Comparison
 We use `is not` operator rather than `not ... is`. While both expressions are functionally identical, the former is more readable and preferred:
 
 ## 3
