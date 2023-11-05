@@ -31,6 +31,41 @@ Every public class and function are required to have a docstring that explains i
 ### Type Hints
 We use Python type hinting system for specifying parameter and return values. 
 
+### Example
+```py
+def create_friend_status(sender: User, receiver: User, request_status: str = 'Pending'):
+    """
+    Create a friend status record in the database.
+
+    Args:
+        sender (User): The User who initiated the friendship request.
+        receiver (User): The User who received the friendship request.
+        request_status (str, optional): The request status, which can be one of 'Pending',
+            'Accepted', or 'Declined'. Defaults to 'Pending' if not specified or if an invalid
+            status is provided.
+
+    Returns:
+        FriendStatus: The created FriendStatus object representing the friendship request.
+
+    Note:
+        - The created FriendStatus object will have an 'is_friend' field set to True if the
+          request_status is 'Accepted', indicating that the users are now friends.
+    """
+    if request_status.title() not in ['Pending', 'Accepted', 'Declined']:
+        request_status = 'Pending'
+
+    is_accepted = request_status == 'Accepted'
+
+    friend_status = FriendStatus.objects.create(
+        sender=sender,
+        receiver=receiver,
+        request_status=request_status,
+        is_friend=is_accepted
+    )
+
+    return friend_status
+```
+
 ## Style Checker Tools
 - flake8
 - coverage 
