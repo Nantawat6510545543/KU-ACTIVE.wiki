@@ -4,7 +4,7 @@ However, we've also included some specific guidelines that our team found helpfu
 
 ## Code Layout
 ### Indentation
-We use 4 spaces per indentation level for more readable, especially in HTML files. 
+We use 4 spaces per indentation level for more readability, especially in HTML files. 
 ### Class Length
 Keep classes short, no more than 100 lines per class.
 
