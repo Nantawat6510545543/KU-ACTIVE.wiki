@@ -33,7 +33,7 @@ We use Python type hinting system for specifying parameter and return values.
 
 ### Example
 ```py
-def create_friend_status(sender: User, receiver: User, request_status: str = 'Pending'):
+def create_friend_status(sender: User, receiver: User, request_status: str = 'Pending') -> FriendStatus:
     """
     Create a friend status record in the database.
 
