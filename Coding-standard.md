@@ -1,4 +1,6 @@
 # Coding standard for our project
+We mostly follow the Python PEP8 convention, which is a well-known choice among our team.
+
 ## Indentation 
 We use 4 spaces per indentation level for more readable, especially in HTML files.
 
