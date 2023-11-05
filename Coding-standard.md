@@ -1,5 +1,5 @@
 # Coding Standards for Our Project
-For the most part, we follow the Python PEP8 convention along with, which is what our team is familiar with.
+For the most part, we follow the Python PEP8 convention, which is what our team is familiar with.
 However, we've also included some specific guidelines that our team found helpful for code readability and maintainability.
 
 ## Code Layout
