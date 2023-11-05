@@ -9,5 +9,8 @@
 6. Authenticated users can create, edit, delete and announce activity.
 7. Authenticated users can view and edit their profiles.
 8. Authenticated users can view another authenticated user's profile.
+9. Authenticated users can view their own calendar.
+10. Authenticated users can create the event in the calendar after participating in the activity.
+11. Authenticated users can remove the event from the calendar after leaving the participating activity.
 9. Administrators can edit and delete any activity.
 10. Administrators can create activity categories.
