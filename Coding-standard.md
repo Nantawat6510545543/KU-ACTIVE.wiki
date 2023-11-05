@@ -6,14 +6,17 @@ However, we've also included some specific guidelines that our team found helpfu
 ### Indentation
 We use 4 spaces per indentation level for more readable, especially in HTML files. 
 ### Class Length
-Keep classes short, no more than 100 lines per class
+Keep classes short, no more than 100 lines per class.
 
 ## Condition style 
 ### Comparison
-We use `is not` operator rather than `not ... is`. While both expressions are functionally identical, the former is more readable and preferred
+We use `is not` operator rather than `not ... is`. While both expressions are functionally identical, the former is more readable and preferred.
 ### Ternary Operator
 Avoid using if-else on a single line.
 ### Guard Clause
+We use guard clauses to simplify conditional logic. This reduces nesting and helps keep the code cleaner.
+### Avoid Nested If-Else
+We avoid nesting if-else statements by breaking complex logic into smaller functions.
 
 ## Naming Convention 
 | Type               | Convention                 | Example                |
@@ -22,8 +25,6 @@ Avoid using if-else on a single line.
 | Classes            | CamelCase                  | `ActivityStatus`, `ActivityFilterer` |
 | Variables/Functions| lowercase_with_underscores | `configure_database_settings`, `local_database` | 
 
-### Avoid Nested If-Else
- 
 ## Docstring Style and Type Hints
 
 ## Style Checker Tools
