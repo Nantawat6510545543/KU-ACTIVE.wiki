@@ -12,7 +12,7 @@ This iteration's goal is to gather feedback and make improvements from user, Dea
 
 # Retrospective
 ## What went right?
-- 
+- Calendar functionality was implemented.
 - 
 ## What went wrong?
 - 
