@@ -6,5 +6,5 @@
 ![KU Active (4)](https://github.com/Nantawat6510545543/KU-ACTIVE/assets/114897362/90b9f1c0-d681-4c09-801a-28b152b5382f)
 
 # Database Model
-![KU-ACTIVE database](https://github.com/Nantawat6510545543/KU-ACTIVE/assets/114897362/7317b987-8728-4880-ada4-d92bc6d3f0b5)
+![KU-ACTIVE database (1)](https://github.com/Nantawat6510545543/KU-ACTIVE/assets/114897362/e1185d16-06a7-471b-8811-9cccb89c49a1)
 
