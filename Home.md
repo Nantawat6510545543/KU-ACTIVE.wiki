@@ -13,7 +13,7 @@ This is a wiki containing documentation for KU-ACTIVE web application project.
 
 * [[Development Plan]]
 
-* [[Domain Model]]
+* [[Project Model]]
 
 * [[Coding standard]]
 
