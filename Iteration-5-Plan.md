@@ -14,7 +14,7 @@ This iteration's goal is to gather feedback and make improvements from user, Dea
 
 # Retrospective
 ## What went right?
-- 
+- Refactoring from the previous iteration has been done.
 - Calendar functionality was implemented and worked as expected.
 - The appearance of the overall application improved.
 ## What went wrong?
