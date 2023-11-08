@@ -18,7 +18,7 @@ This iteration's goal is to imprement the calendar functionality, improve overal
 ## What went wrong?
 - Some of the pages' appearances were not finished being improved.
 - The tests are only slightly increased and may need to be moved to the next iteration, along with reworking the tests from the previous iterations.
-- Working in this iteration, we face the fact that we need to wait for others to work because in this iteration we try to work both the frontend and the backend within a branch.
+- Working in this iteration, we face the fact that sometime we need to wait for others to work because in this iteration we try to work both the frontend and the backend within a branch.
 - We have to replan the overall plan of our application because of some unexpected errors.
 - Some parts of the code cause errors that affect the whole application and take time to fix.
 
