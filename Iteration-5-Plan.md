@@ -1,16 +1,12 @@
 # Goal
 This iteration's goal is to gather feedback and make improvements from user, Deal with any problems or suggestions and Making installation instructions.
 # Features
-1) Conduct User Acceptance Testing (UAT) with real users to gather feedback and make improvements.
-2) Deal with any problems or suggestions from the UAT procedure.
-3) project's documentation, including user manuals.
-4) Calendar functionality.
+1) Write more tests to cover the project.
+2) Calendar functionality.
 
 # Milestone
-1) User Acceptance Testing has been completed successfully with the gathering of useful comments.
-2) All problems and suggestions from the UAT were handled and fixed.
-3) User manuals documentation are available.
-4) Calendar functionality is available.
+1) More tests were implemented.
+2) Calendar functionality is available.
 
 # Retrospective
 ## What went right?
