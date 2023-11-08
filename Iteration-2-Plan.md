@@ -1,7 +1,7 @@
 # Goal
 This iteration aims to enhance the user protection of the app by implementing various features related to user authentication and tests for itself.
 
-# Features
+# Requirements
 1) OAuth-based authentication methods
 2) tests for user authentication.
 3) Implement user profiles and friendship model.
