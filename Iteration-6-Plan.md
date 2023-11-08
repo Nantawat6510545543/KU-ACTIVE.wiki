@@ -7,7 +7,7 @@ This iteration's goal is to Review all of the features and make the app ready fo
 
 # Milestone
 1) End-to-end tests cover most of the features.
-2) 90% or more of the code must be covered
+2) 90% or more of the code must be covered.
 3) Successful deployment of the web application. 
 
 # Tasks
