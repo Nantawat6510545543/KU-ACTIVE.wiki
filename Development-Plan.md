@@ -17,14 +17,13 @@ Our team will use an iterative and incremental process with iteration length of 
 | 3 | Start Implementing pages using WYSIWYG including index, user profile, friends list, login, signup, and logout pages and navigation bar.
 |   | Implement Django views and URLs in accordance with WYSIWYG.
 |   | Write tests for views and continue writing tests for models.
-|   | Set up secure storage for the user's work using Neon and Firebase.
+|   | Set up secure storage for the user's work using Neon.
 | 4 | Improve the overall appearance of the web application.
-|   | Conduct refactoring for code optimization and maintainability.
-|   | Set up secure storage for the user's work.
-| 5 | Conduct User Acceptance Testing (UAT) with real users to gather feedback and make improvements.
-|   | Deal with any problems or suggestions from the UAT procedure.
-|   | Write the project's documentation, including user manuals.
+|   | Conduct refactoring for code optimization and maintainability. 
+| 5 | Write more tests to cover the project.
+|   | Calendar functionality.
 | 6 | Review and test application. 
+|   | Implement End-to-end tests and coverage to ensure most functions are thoroughly tested.
 |   | Deploy the web application.
 
 # Milestones
@@ -43,12 +42,12 @@ Our team will use an iterative and incremental process with iteration length of 
 |   | Tests are functioning.
 |   | Implement secure storage for user-generated content using Neon and Firebase.
 | 4 | Achieve a significantly enhanced overall appearance.
-|   | Conduct thorough code refactoring for improved maintainability.
-|   | Implement secure storage for user-generated content.
-| 5 | User Acceptance Testing has been completed successfully with the gathering of useful comments.
-|   | All problems and suggestions from the UAT were handled and fixed.
-|   | User manuals documentation are available.
+|   | Conduct thorough code refactoring for improved maintainability. 
+| 5 | More tests were implemented.
+|   | Calendar functionality is available.
 | 6 | Successful deployment of the web application.
+|   | 90% or more of the code must be covered.
+|   | Successful deployment of the web application.
 
 # Technology and Tools
 * `Python` programming language to implement the application.
