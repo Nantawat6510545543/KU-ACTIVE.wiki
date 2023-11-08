@@ -5,13 +5,13 @@ The goal for this iteration is to implementing webpages and Django views by addi
 1) Start Implementing pages using WYSIWYG including index, user profile, friends list, login, signup, and logout pages and navigation bar.
 2) Implement Django views, forms and URLs in accordance with WYSIWYG.
 3) Tests for views and models.
-4) Set up secure Neon and Firebase storage.
+4) Set up secure Neon storage.
 
 # Milestone
 1) Django views and URLs are implemented according to WYSIWYG.
 2) Initial work on views, forms and URLs according to WYSIWYG.
 3) Tests are functioning.
-4) Implement Neon and Firebase storage.
+4) Implement Neon storage.
 
 # Retrospective
 
