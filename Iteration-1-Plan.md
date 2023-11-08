@@ -1,6 +1,7 @@
 # Goal
 This iteration aims to Initialize everything start with planning the Project, create UML models, coding model, Initialize the GitHub repository, repository wiki and repository project.
-# Operation
+
+# Requirements
 1) Project planning.
 2) UML models.
 3) Initialize the repository on GitHub, complete the wiki page, and development plan.
