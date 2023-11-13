@@ -3,7 +3,7 @@
 
 
 # Design Model 
-![KU Active](https://github.com/Nantawat6510545543/KU-ACTIVE/assets/114897362/6f78b376-8e83-40f5-9af2-2f4d865a26b5)
+![KU Active (2)](https://github.com/Nantawat6510545543/KU-ACTIVE/assets/114897362/86c76056-520c-48c7-b9cd-ea17026f88e6)
 
 # Database Model
 ![KU-ACTIVE database (1)](https://github.com/Nantawat6510545543/KU-ACTIVE/assets/114897362/e1185d16-06a7-471b-8811-9cccb89c49a1)
