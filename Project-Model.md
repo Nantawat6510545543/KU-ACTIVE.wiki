@@ -1,5 +1,5 @@
 # Domain Model
-![KU Active model (1)](https://github.com/Nantawat6510545543/KU-ACTIVE/assets/114897362/993ee3af-6886-4f70-bd4c-6677e22e65f8)
+![KU Active model (2)](https://github.com/Nantawat6510545543/KU-ACTIVE/assets/114897362/76c927a7-5e7f-4359-8f92-b1c71c36602a)
 
 # Design Model 
 ![KU Active (4)](https://github.com/Nantawat6510545543/KU-ACTIVE/assets/114897362/102a8b90-f4e7-41ff-93e7-9f30a7a4812a)
