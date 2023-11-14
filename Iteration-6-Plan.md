@@ -12,3 +12,10 @@ This iteration's goal is to Review all of the features and make the app ready fo
 
 # Tasks
 All tasks were recorded on the [Project Board for Iteration 6](https://github.com/users/Nantawat6510545543/projects/4/views/7).
+
+# Retrospective
+## What went right?
+
+## What went wrong? 
+
+## What to do to improve?
