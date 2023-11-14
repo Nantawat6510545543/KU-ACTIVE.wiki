@@ -27,6 +27,7 @@ This is a wiki containing documentation for KU-ACTIVE web application project.
 * [[Iteration 4 Plan]]
 * [[Iteration 5 Plan]]
 * [[Iteration 6 Plan]]
+* [[Iteration 7 Plan]]
 
 ## Project Board
 
