@@ -1,10 +1,10 @@
 # Goal
 The goal for this iteration is to enhance the user experience and functionality of the app.
-# Features
+# Requirements
 1) Improve the overall appearance of the web application.
 2) Conduct refactoring for code optimization and maintainability.
 
-# Requirements
+# Milestone
 1) Achieve a significantly enhanced overall appearance.
 2) Conduct thorough code refactoring for improved maintainability.
 
