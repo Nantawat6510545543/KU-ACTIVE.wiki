@@ -25,6 +25,10 @@ Our team will use an iterative and incremental process with iteration length of 
 | 6 | Review and test application. 
 |   | Implement End-to-end tests and coverage to ensure most functions are thoroughly tested.
 |   | Deploy the web application.
+| 7 | Continue writing the test.
+|   | Improved stability of large uploads or requests for deployed applications.
+|   | Find bugs and fix them.
+|   | Update all documents include README.md and Installation.md.
 
 # Milestones
 | Iteration | Milestone
@@ -48,6 +52,10 @@ Our team will use an iterative and incremental process with iteration length of 
 | 6 | Successful deployment of the web application.
 |   | 90% or more of the code must be covered.
 |   | Successful deployment of the web application.
+| 7 | Code coverage must more than 90% and include end-to-end tests.
+|   | Website is stable.
+|   | Most of the bugs are resolve.
+|   | All documents set are accurate and updated.
 
 # Technology and Tools
 * `Python` programming language to implement the application.
