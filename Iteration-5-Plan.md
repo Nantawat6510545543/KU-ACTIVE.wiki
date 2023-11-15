@@ -5,7 +5,7 @@ This iteration's goal is to imprement the calendar functionality, improve overal
 1) Write more tests to cover the project.
 2) Calendar functionality.
 
-# Requirements
+# Milestone
 1) More tests were implemented.
 2) Calendar functionality is available.
 
