@@ -9,7 +9,7 @@ This iteration's goal is to improve applications and make the application appear
 # Milestone 
 - Code coverage must more than 90% and include end-to-end tests.
 - Website is stable.
-- Most of the bugs are resolve .
+- Most of the bugs are resolve.
 - All documents set are accurate and updated.
 
 # Tasks
