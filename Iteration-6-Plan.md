@@ -15,7 +15,14 @@ All tasks were recorded on the [Project Board for Iteration 6](https://github.co
 
 # Retrospective
 ## What went right?
+- Most of the webpages are more responsive.
+- Our application is now hosted at https://ku-active.fly.dev/
 
 ## What went wrong? 
+- Only 70% of the code was covered with tests.
+- End-to-end tests are not implemented and will be moved to the next iteration.
+- Some code that finds errors needs to be fixed before continuing to implement new features.
 
 ## What to do to improve?
+- Improve and implement some features received from feedback.
+- Write more tests right after adding new features.
