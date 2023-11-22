@@ -68,6 +68,9 @@ def create_friend_status(sender: User, receiver: User, request_status: str = 'Pe
 
 ## Style Checker Tools
 - flake8
+
+## Tests Tools
+- unit test
 - coverage 
 
 
