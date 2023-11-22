@@ -28,6 +28,7 @@ This is a wiki containing documentation for KU-ACTIVE web application project.
 * [[Iteration 5 Plan]]
 * [[Iteration 6 Plan]]
 * [[Iteration 7 Plan]]
+* [[Iteration 8 Plan]]
 
 ## Project Board
 
@@ -38,4 +39,5 @@ This is a wiki containing documentation for KU-ACTIVE web application project.
 * [Iteration 5](https://github.com/users/Nantawat6510545543/projects/4/views/6)
 * [Iteration 6](https://github.com/users/Nantawat6510545543/projects/4/views/7)
 * [Iteration 7](https://github.com/users/Nantawat6510545543/projects/4/views/8)
+* [Iteration 8](https://github.com/users/Nantawat6510545543/projects/4/views/9)
 * [Backlog](https://github.com/users/Nantawat6510545543/projects/4/views/1)
