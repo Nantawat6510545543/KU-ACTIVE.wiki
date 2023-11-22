@@ -13,7 +13,7 @@ This iteration aims to improve the application, qualify the code, add some docst
 - The application is now fully operational and ready for use, with all functions working as expected.
 
 # Tasks
-All tasks were recorded on the [Project Board for Iteration 8](https://github.com/users/Nantawat6510545543/projects/4/views/9).
+All tasks were recorded on the [Project Board for Iteration 8](https://github.com/users/Nantawat6510545543/projects/4/views/10).
 
 # Retrospective
 ## What went right?
