@@ -73,6 +73,9 @@ def create_friend_status(sender: User, receiver: User, request_status: str = 'Pe
 - unit test
 - coverage 
 
+## Debugger
+- Django debug toolbar
+
 
 
 
