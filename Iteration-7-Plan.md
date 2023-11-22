@@ -13,7 +13,7 @@ This iteration's goal is to improve applications and make the application appear
 - All documents set are accurate and updated.
 
 # Tasks
-All tasks were recorded on the [Project Board for Iteration 7](https://github.com/users/Nantawat6510545543/projects/4/views/8).
+All tasks were recorded on the [Project Board for Iteration 7](https://github.com/users/Nantawat6510545543/projects/4/views/9).
 
 # Retrospective
 ## What went right?
