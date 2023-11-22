@@ -17,7 +17,12 @@ All tasks were recorded on the [Project Board for Iteration 7](https://github.co
 
 # Retrospective
 ## What went right?
+- 96% of tests are coverage.
+- Appearance in pages are improved.
+- All bugs encountered by our team have been fixed.
 
-## What went wrong? 
+## What went wrong?
+- Our team was less familiar with end-to-end testing, which resulted in the test writing being delayed and not being able to be completed in this iteration.
 
 ## What to do to improve?
+- Learn how to improve the E2E testing.
