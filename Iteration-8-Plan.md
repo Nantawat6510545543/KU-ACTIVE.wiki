@@ -1,5 +1,5 @@
 # Goal
-This iteration aims to improve the application, qualify the code, add some docstrings, and debug the errors and bugs found.
+This iteration aims to improve the application, qualify the code, add some docstrings, and debug the errors and bugs found or reported.
 
 # Requirements
 - Debug errors and bugs found.
