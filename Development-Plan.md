@@ -7,7 +7,7 @@ Our team will use an iterative and incremental process with iteration length of 
 |-- | --
 | 1 | Project planning.
 |   | Create UML models.
-|   | Initialize the repository on Github, complete the wiki page, and development plan.
+|   | Initialize the repository on GitHub, complete the wiki page, and development plan.
 |   | Implement the Django model.
 |   | Externalize configuration.
 |   | Write tests for models.
@@ -25,10 +25,14 @@ Our team will use an iterative and incremental process with iteration length of 
 | 6 | Review and test application. 
 |   | Implement End-to-end tests and coverage to ensure most functions are thoroughly tested.
 |   | Deploy the web application.
-| 7 | Continue writing the test.
+| 7 |Continue writing the test.
 |   | Improved stability of large uploads or requests for deployed applications.
-|   | Find bugs and fix them.
+|   | Find bugs and fix them. 
 |   | Update all documents include README.md and Installation.md.
+| 8 | Debug errors and bugs found.
+|   | Write useful and descriptive docstrings.
+|   | Write E2E tests.
+
 
 # Milestones
 | Iteration | Milestone
@@ -56,6 +60,10 @@ Our team will use an iterative and incremental process with iteration length of 
 |   | Website is stable.
 |   | Most of the bugs are resolve.
 |   | All documents set are accurate and updated.
+| 8 | The errors and bugs found should be debugged as much as possible.
+|   | The code should have some useful and descriptive docstrings.
+|   | E2E tests should be provided.
+|   | The application is now fully operational and ready for use, with all functions working as expected.
 
 # Technology and Tools
 * `Python` programming language to implement the application.
