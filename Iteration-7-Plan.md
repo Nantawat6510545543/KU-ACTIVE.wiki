@@ -7,9 +7,9 @@ This iteration's goal is to improve applications and make the application appear
 - Update all documents include README.md and Installation.md.
 
 # Milestone 
-- Code coverage must more than 90% and include end-to-end tests.
+- Code coverage must be more than 90% and include end-to-end tests.
 - Website is stable.
-- Most of the bugs are resolve.
+- Most of the bugs are resolved.
 - All documents set are accurate and updated.
 
 # Tasks
