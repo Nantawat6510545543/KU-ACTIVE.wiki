@@ -6,7 +6,7 @@ So that I can make a decision about whether I am going to join or not.
 ### Activity Participate
 As a Kasetsart student who wants to participate in an activity,  
 I want a participation system,  
-So that the activity organizer will get my information to prepare the activity.
+So that the activity organizer would be able to get my information to prepare the activity.
 
 ### Calendar
 As a Kasetsart student who wants an automatic scheduling system,  
