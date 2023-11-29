@@ -32,12 +32,15 @@ As a Kasetsart student who wants to add friends,
 I want to edit my profile,  
 So that others would be able to get my information.
 
-### Activity Create
+### Activity Management
 As an activity organizer,  
 I want to create, publish and announce my activity,  
 So that anyone can see my published activity.
 
-### Activity Management
+As an activity organizer who gave the wrong information,  
+I want to edit the activity I have created,  
+So that anyone would not misunderstand the details.
+
 As an activity organizer,  
 I want to see the participants in my activity,  
 So that I can manage the participant list and prepare the activity for them.
