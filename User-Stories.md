@@ -35,7 +35,7 @@ So that others would be able to get my information.
 ### Activity Management
 As an activity organizer,  
 I want to create, publish and announce my activity,  
-So that anyone can see my published activity.
+So that anyone can see my published activity.  
 
 As an activity organizer who gave the wrong information,  
 I want to edit the activity I have created,  
