@@ -23,6 +23,15 @@ As a Kasetsart student who wants to do activities with my friends,
 I want to send or accept friend requests,  
 So that I can see the activity that my friend joined and join with them.
 
+### Profile management
+As a Kasetsart student who wants to add friends,  
+I want to view their profile,  
+So that I would be able to get their information.  
+
+As a Kasetsart student who wants to add friends,  
+I want to edit my profile,  
+So that others would be able to get my information.
+
 ### Activity Create
 As an activity organizer,  
 I want to create, publish and announce my activity,  
