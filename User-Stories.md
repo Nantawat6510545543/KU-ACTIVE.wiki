@@ -1,4 +1,4 @@
-### Activity Details 
+### Activity Details / Activity Room
 As a Kasetsart student who wants to find some interesting activities,  
 I want to see the available activity and the details,  
 So that I can make a decision about whether I am going to join or not.
