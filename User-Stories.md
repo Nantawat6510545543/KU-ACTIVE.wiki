@@ -3,6 +3,11 @@ As a Kasetsart student who wants to find some interesting activities,
 I want to see the available activity and the details,  
 So that I can make a decision about whether I am going to join or not.
 
+### Search System
+As a Kasetsart student who wants to find some interesting activities,  
+I want to search for activities using some specific information,  
+So that I would be able to find activities that suit my preferences most.
+
 ### Activity Participate
 As a Kasetsart student who wants to participate in an activity,  
 I want a participation system,  
@@ -37,9 +42,9 @@ As an activity organizer,
 I want to create, publish and announce my activity,  
 So that anyone can see my published activity.  
 
-As an activity organizer who gave the wrong information,  
-I want to edit the activity I have created,  
-So that anyone would not misunderstand the details.
+As an activity organizer who gave the wrong information,  
+I want to edit the activity I have created,  
+So that anyone would not misunderstand the details.  
 
 As an activity organizer,  
 I want to see the participants in my activity,  
