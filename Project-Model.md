@@ -6,7 +6,7 @@
 
 # Class Diagram
 view class diagram at [lucidchart](https://lucid.app/lucidchart/500f76b3-c04c-412f-b995-8a1b91230d03/edit?viewport_loc=-1331%2C-1319%2C3816%2C1851%2C0_0&invitationId=inv_8c866865-af69-4d26-83ad-9054342489db)
-![KU Active](https://github.com/Nantawat6510545543/KU-ACTIVE/assets/114897362/b247fda3-3e74-4578-b2a4-585406782b37)
+![KU Active (3)](https://github.com/Nantawat6510545543/KU-ACTIVE/assets/114897362/9e5777ed-cf73-47d7-9617-2e2ae1350f63)
 
 # Database Model
 ![KU-ACTIVE database (1)](https://github.com/Nantawat6510545543/KU-ACTIVE/assets/114897362/e1185d16-06a7-471b-8811-9cccb89c49a1)
