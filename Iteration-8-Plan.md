@@ -17,7 +17,10 @@ All tasks were recorded on the [Project Board for Iteration 8](https://github.co
 
 # Retrospective
 ## What went right?
+- A bounce of bugs has been fixed and the code has been refactored as expected.
 
 ## What went wrong? 
+- We have decided, estimated the time, and found that some bugs will not be fixed in time.
 
 ## What to do to improve?
+- Try to find bugs earlier.
