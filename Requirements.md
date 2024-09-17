@@ -1,20 +1,14 @@
 # Requirements
 ## Investor Requirements
-1. Anyone can view the activities.
-2. Anyone can view the specific details of each activity.
-3. Anyone can search for any activity.
-3. Authenticated users can participate in and leave any activity.
-4. Authenticated users can favorite any activity.
-5. Authenticated users can send, accept and reject friend requests.
-6. Authenticated users can unfriend their friends.
-6. Authenticated users can create, edit, delete and announce activity.
-7. Authenticated users can view and edit their profiles.
-8. Authenticated users can view another authenticated user's profile.
-9. Authenticated users can view their own calendar.
-10. Authenticated users can create the event in the calendar after participating in the activity.
-11. Authenticated users can remove the event from the calendar after leaving the participating activity.
-9. Administrators can edit and delete any activity.
-10. Administrators can create activity categories.
+1. Anyone can view available investment opportunities.
+2. Authenticated investors can create and log into their accounts.
+3. Authenticated investors can update their personal information and preferences.
+4. Authenticated investors can search for investment opportunities.
+5. Authenticated investors can apply filters and sort investment opportunities by criteria such as industry, funding stage, or location.
+6. Authenticated investors can pledge or invest in startups/projects, understanding that a 3% fee is applied.
+7. Authenticated investors can access their investment dashboard to monitor performance and returns.
+8. Authenticated investors can receive email notifications about new investment opportunities, confirmations, and important updates.
+9. Authenticated investors can receive real-time notifications within the platform for time-sensitive updates.
 
 ## Startup Founder Requirements
 1. Anyone can view startup/project profiles.
